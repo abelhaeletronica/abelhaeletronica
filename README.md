@@ -1,27 +1,18 @@
-# Welcome to My GitHub Repository
+# Gustavo Teodoro de Assis
 
-## About Me
-Hello, I'm a Brazilian architect, artist, and ceramic researcher based in Portugal. My work explores the intersections of clay, material culture, collective making, and hybrid digital fabrication through artistic research and experimental practice.
+I'm a Brazilian architect, ceramic artist, and researcher based in Portugal. My work brings together architecture, clay, earthen construction, and computational methods. I study how people coordinate through the traces they leave in materials, and how tools shape what researchers can find in documents.
 
-My interest in ceramics deepened during a residency in Kyoto, where I studied traditional craftsmanship and material processes. I am currently pursuing a Master's degree in Glass and Ceramic Art and Science at NOVA University Lisbon and the Faculty of Fine Arts of the University of Lisbon (VICARTE Research Unit).
+I hold a master's degree in Glass and Ceramic Art and Science from NOVA University Lisbon, developed in the context of the VICARTE research unit. My dissertation, *Memory and Desire*, investigated collective making with unfired clay in a degraded public space.
 
-## Research & Projects
-This repository gathers projects, experiments, research notes, and process documentation involving:
+## Selected projects
 
-- Clay and earth-based artistic practices
-- Hybrid digital-manual fabrication
-- Generative systems and computational processes
-- Ceramic experimentation and material research
-- Architecture, landscape, and collective making
-- Open research documentation and process archives
-- Stigmergy, precarious material systems, and situated knowledge
-
-## Collaborations
-I am interested in collaborations across art, architecture, material research, digital fabrication, and experimental technologies.
+- [O Rato](https://github.com/abelhaeletronica/o-rato-research) — Experimental research software for tracing how documents are processed, interpreted, indexed, and retrieved. Developed as part of *The Technologies of Finding*.
+- [Worlds of Clay](https://github.com/abelhaeletronica/assis-2026-interface-focus) — A research manuscript and its supporting materials, exploring how traces in clay and other materials become cues for collective action.
+- [Clay, Gesture and Stigmergic Processes](https://github.com/abelhaeletronica/clay-stigmergy-material) — Photographic documentation of ceramic experiments and installation work with clay.
+- [Generative Art](https://github.com/abelhaeletronica/generative_art) — Sketches in p5.js exploring movement, randomness, and generative form.
 
 ## Contact
-Email: guteoassis@gmail.com
 
-LinkedIn: [gustavo-t-assis](https://www.linkedin.com/in/gustavo-t-assis/)
+I'm open to collaborations in architecture, ceramic arts, material research, and digital fabrication.
 
-Instagram: [@gustavo.assis.art](https://www.instagram.com/gustavo.assis.art/)
+[Email](mailto:guteoassis@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gustavo-t-assis/) · [Instagram](https://www.instagram.com/gustavo.assis.art/)
