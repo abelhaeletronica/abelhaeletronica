@@ -8,7 +8,6 @@ I hold a master's degree in Glass and Ceramic Art and Science from NOVA Universi
 
 - [O Rato](https://github.com/abelhaeletronica/o-rato-research) — Experimental research software for tracing how documents are processed, interpreted, indexed, and retrieved. Developed as part of *The Technologies of Finding*.
 - [Worlds of Clay](https://github.com/abelhaeletronica/assis-2026-interface-focus) — A research manuscript and its supporting materials, exploring how traces in clay and other materials become cues for collective action.
-- [Clay, Gesture and Stigmergic Processes](https://github.com/abelhaeletronica/clay-stigmergy-material) — Photographic documentation of ceramic experiments and installation work with clay.
 - [Generative Art](https://github.com/abelhaeletronica/generative_art) — Sketches in p5.js exploring movement, randomness, and generative form.
 
 ## Contact
